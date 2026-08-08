@@ -28,6 +28,8 @@ I love building projects that solve **real-world problems with clean, modern sol
 ---
 
 ## 🎯 Experience  
+- **Software Development Intern @ Biltzentech Pvt. Ltd. | Jul 2026 – Present** - Leveraged AI-driven engineering workflows to rapidly architect and deploy a secure, scalable full-stack B2B SaaS platform. 
+- **Software Engineering Intern @ ExpertQuest (Remote/Hybrid) | Dec 2025 – Jun 2026** - Contributing to frontend UI, AI-powered features, and backend APIs for an expert discovery platform. 
 - **Customer Success Intern @ Reactore (2025)** – Explored Devum platform, built sample apps, bug reporting, and onboarding guides.  
 - **Project Intern @ SDMIMD (2024)** – Implemented IRINS system to enhance faculty research visibility.  
 - **Product Intern @ Inside Out | DGA (2023)** – Designed ERP app workflows & documentation.  
